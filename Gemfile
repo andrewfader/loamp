@@ -30,6 +30,6 @@ group :test do
   gem 'factory_bot', '~> 6.2'
   gem 'faker', '~> 3.2'
   gem 'ostruct', '~> 0.6'
-  gem 'rspec-mocks', '~> 3.12'
+  gem 'rspec-mocks', '~> 3.13'
   gem 'simplecov', '~> 1.3.2'
 end

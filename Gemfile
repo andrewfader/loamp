@@ -27,7 +27,7 @@ group :development, :test do
 end
 
 group :test do
-  gem 'factory_bot', '~> 6.2'
+  gem 'factory_bot', '~> 6.7'
   gem 'faker', '~> 3.2'
   gem 'ostruct', '~> 0.6'
   gem 'rspec-mocks', '~> 3.12'

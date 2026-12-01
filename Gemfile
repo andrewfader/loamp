@@ -23,7 +23,7 @@ group :development, :test do
   gem 'rspec', '~> 3.12'
   gem 'rubocop', '~> 1.92'
   gem 'rubocop-performance', '~> 1.27'
-  gem 'rubocop-rspec', '~> 3.0'
+  gem 'rubocop-rspec', '~> 3.11'
 end
 
 group :test do

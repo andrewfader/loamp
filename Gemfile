@@ -4,7 +4,7 @@ source 'https://rubygems.org'
 
 ruby '>= 4.0'
 
-gem 'gtk4', '~> 4.3'
+gem 'gtk4', '~> 4.4'
 
 # Audio playback pipeline
 gem 'gstreamer', '~> 4.3'

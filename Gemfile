@@ -7,7 +7,7 @@ ruby '>= 4.0'
 gem 'gtk4', '~> 4.3'
 
 # Audio playback pipeline
-gem 'gstreamer', '~> 4.3'
+gem 'gstreamer', '~> 4.4'
 
 # Metadata: taglib covers mp3/flac/ogg/opus/m4a plus embedded artwork
 gem 'taglib-ruby', '~> 2.0'
